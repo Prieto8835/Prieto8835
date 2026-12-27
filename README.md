@@ -1,3 +1,4 @@
+[🇧🇷 Português](README.pt-br.md) | [🇺🇸 English](README.md)
 
 <h1 align="center">Hi, I'm Prieto! 👋</h1>
 

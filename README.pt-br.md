@@ -1,8 +1,10 @@
 [🇧🇷 Português](README.pt-br.md) | [🇺🇸 English](README.md)
 
-# Olá, eu sou o Prieto! 👋
+<h1 align="center">Olá, eu sou o Prieto! 👋</h1>
 
-\<h3 align="center">   Técnico em Eletrônica | Estudante de ADS | Futuro Desenvolvedor \</h3>
+<h3 align="center">
+  Técnico em Eletrônica | Estudante de ADS | Futuro Desenvolvedor
+</h3>
 
 ---
 
@@ -49,6 +51,6 @@ Tenho interesse especial na integração entre hardware e software, principalmen
 
 ---
 
-\<p align="center">
-&#x20; \<i>Sempre aprendendo, desenvolvendo e evoluindo. 🚀\</i>
-\</p>
+<p align="center">
+  <i>Sempre aprendendo, desenvolvendo e evoluindo. 🚀</i>
+</p>
